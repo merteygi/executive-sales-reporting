@@ -1,0 +1,4 @@
+minimum_change = 4000
+minimum_growth = 0.10
+max_stories = 3
+launch_shift_days = 3

@@ -1,0 +1,19 @@
+level,entity,change,growth_pct,margin_change,driver,timing,score,decision
+item,Dutch Home Shirt,-38000,-67.9,-11700,Dutch Home Shirt,Check launch timing,10.29,highlight
+category,National kits,-40000,-57.1,-12000,Dutch Home Shirt,Check launch timing,10.076,repeated driver
+collection,Netherlands,-40000,-57.1,-12000,Dutch Home Shirt,Check launch timing,10.076,repeated driver
+item,Sprint Pro,16000,22.9,10300,Sprint Pro,,5.524,highlight
+category,Football boots,16000,20.0,10600,Sprint Pro,,5.467,repeated driver
+collection,Performance,16000,20.0,10600,Sprint Pro,,5.467,repeated driver
+category,Accessories,1700,3400.0,545,Carry Bag,,4.425,below threshold
+collection,Travel,1700,3400.0,545,Carry Bag,,4.425,below threshold
+item,Laces,500,1000.0,145,Laces,,4.125,below threshold
+category,Teamwear,-8000,-10.5,-2540,Club Jacket,,2.144,highlight
+collection,Training,-8000,-10.5,-2540,Club Jacket,,2.144,repeated driver
+item,Club Jacket,-8000,-10.5,-2540,Club Jacket,,2.144,repeated driver
+category,Other,2300,1.2,10115,Other lines,,1.665,below threshold
+collection,Other,2300,1.2,10115,Other lines,,1.665,below threshold
+item,Other lines,2300,1.2,10115,Other lines,,1.665,below threshold
+item,Carry Bag,1200,no baseline,400,Carry Bag,,1.3,below threshold
+item,Dutch Training Top,-2000,-14.3,-300,Dutch Training Top,,0.719,below threshold
+item,Sprint Club,0,0.0,300,Sprint Club,,0.067,below threshold

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1260" viewBox="0 0 1200 1260" font-family="Arial, sans-serif" role="img" aria-label="Synthetic weekly retail executive summary">
+<rect x="0" y="0" width="1200" height="1260" rx="0" fill="#eef3f6"/>
+<rect x="0" y="0" width="1200" height="132" rx="0" fill="#112e42"/>
+<text x="32" y="35" text-anchor="start" font-size="16" fill="#92ead3" font-weight="700">COMMERCIAL ANALYTICS     /     WEEKLY SALES</text>
+<text x="32" y="91" text-anchor="start" font-size="44" fill="white" font-weight="700">Executive summary</text>
+<text x="1168" y="48" text-anchor="end" font-size="24" fill="white" font-weight="700">28 Dec 2026</text>
+<text x="1168" y="87" text-anchor="end" font-size="16" fill="#92ead3" font-weight="700">FICTIONAL DATA     •     EUR</text>
+<text x="32" y="172" text-anchor="start" font-size="24" fill="#112e42" font-weight="700">Last 7 days</text>
+<text x="1168" y="172" text-anchor="end" font-size="18" fill="#516679" font-weight="400">21 Dec – 27 Dec 2026    /    YoY vs aligned weekdays</text>
+<rect x="32" y="194" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="47" y="221" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Net turnover</text>
+<text x="47" y="261" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€392,000</text>
+<text x="292" y="259" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">-6.7%</text>
+<text x="47" y="293" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €420,000    ·    2024  €350,000</text>
+<rect x="319" y="194" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="334" y="221" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Net margin</text>
+<text x="334" y="261" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€141,120</text>
+<text x="579" y="259" text-anchor="end" font-size="18" fill="#00745f" font-weight="700">+5.0%</text>
+<text x="334" y="293" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €134,400    ·    2024  €112,000</text>
+<rect x="606" y="194" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="621" y="221" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Advertising cost</text>
+<text x="621" y="261" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€53,120</text>
+<text x="866" y="259" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">+5.4%</text>
+<text x="621" y="293" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €50,400    ·    2024  €42,000</text>
+<rect x="893" y="194" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="908" y="221" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Net profit¹</text>
+<text x="908" y="261" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€88,000</text>
+<text x="1153" y="259" text-anchor="end" font-size="18" fill="#00745f" font-weight="700">+4.8%</text>
+<text x="908" y="293" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €84,000    ·    2024  €70,000</text>
+<rect x="32" y="324" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="47" y="351" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Orders</text>
+<text x="47" y="391" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">6,400</text>
+<text x="292" y="389" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">-14.7%</text>
+<text x="47" y="423" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  7,500    ·    2024  6,250</text>
+<rect x="319" y="324" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="334" y="351" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Margin rate</text>
+<text x="334" y="391" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">36.00%</text>
+<text x="579" y="389" text-anchor="end" font-size="18" fill="#00745f" font-weight="700">+4.00 pp</text>
+<text x="334" y="423" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  32.00%    ·    2024  32.00%</text>
+<rect x="606" y="324" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="621" y="351" text-anchor="start" font-size="17" fill="#516679" font-weight="700">AOV excl. VAT</text>
+<text x="621" y="391" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€61.25</text>
+<text x="866" y="389" text-anchor="end" font-size="18" fill="#00745f" font-weight="700">+9.4%</text>
+<text x="621" y="423" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €56.00    ·    2024  €56.00</text>
+<rect x="893" y="324" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="908" y="351" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Return orders</text>
+<text x="908" y="391" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">880</text>
+<text x="1153" y="389" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">+10.0%</text>
+<text x="908" y="423" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  800    ·    2024  625</text>
+<rect x="32" y="454" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="47" y="481" text-anchor="start" font-size="17" fill="#516679" font-weight="700">GA sessions</text>
+<text x="47" y="521" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">192,000</text>
+<text x="292" y="519" text-anchor="end" font-size="18" fill="#00745f" font-weight="700">+6.7%</text>
+<text x="47" y="553" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  180,000    ·    2024  160,000</text>
+<rect x="319" y="454" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="334" y="481" text-anchor="start" font-size="17" fill="#516679" font-weight="700">GA transactions</text>
+<text x="334" y="521" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">6,048</text>
+<text x="579" y="519" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">-13.8%</text>
+<text x="334" y="553" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  7,020    ·    2024  5,800</text>
+<rect x="606" y="454" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="621" y="481" text-anchor="start" font-size="17" fill="#516679" font-weight="700">GA conversion</text>
+<text x="621" y="521" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">3.15%</text>
+<text x="866" y="519" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">-0.75 pp</text>
+<text x="621" y="553" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  3.90%    ·    2024  3.62%</text>
+<rect x="893" y="454" width="275" height="118" rx="12" fill="#ffffff"/>
+<text x="908" y="481" text-anchor="start" font-size="17" fill="#516679" font-weight="700">Daily turnover · 7D</text>
+<text x="908" y="521" text-anchor="start" font-size="29" fill="#112e42" font-weight="700">€56,000</text>
+<text x="1153" y="519" text-anchor="end" font-size="18" fill="#ae3f25" font-weight="700">-6.7%</text>
+<text x="908" y="553" text-anchor="start" font-size="15" fill="#516679" font-weight="400">2025  €60,000    ·    2024  €50,000</text>
+<rect x="32" y="591" width="1136" height="91" rx="12" fill="#d7eee8"/>
+<text x="52" y="626" text-anchor="start" font-size="23" fill="#00745f" font-weight="700">Margin rate +4.0 pp    /    Profit after advertising €+4,000.</text>
+<text x="52" y="658" text-anchor="start" font-size="18" fill="#112e42" font-weight="400">Orders -1,100 YoY    •    AOV €+5.25    •    Daily turnover €56,000 vs €60,000 last year.</text>
+<rect x="32" y="699" width="1136" height="306" rx="12" fill="#ffffff"/>
+<text x="54" y="732" text-anchor="start" font-size="16" fill="#00745f" font-weight="700">LAUNCH REVIEW     /     NETHERLANDS</text>
+<text x="54" y="772" text-anchor="start" font-size="30" fill="#112e42" font-weight="700">Dutch Home Shirt</text>
+<text x="1142" y="771" text-anchor="end" font-size="26" fill="#ae3f25" font-weight="700">-67.9% YoY</text>
+<text x="54" y="804" text-anchor="start" font-size="18" fill="#516679" font-weight="400">The two reporting weeks captured different portions of the launch. Compare equal selling windows before judging demand.</text>
+<text x="54" y="845" text-anchor="start" font-size="16" fill="#516679" font-weight="700">Period</text>
+<text x="204" y="845" text-anchor="start" font-size="16" fill="#516679" font-weight="700">Weekly turnover</text>
+<text x="660" y="845" text-anchor="start" font-size="16" fill="#516679" font-weight="700">Days on sale</text>
+<text x="840" y="845" text-anchor="start" font-size="16" fill="#516679" font-weight="700">Per selling day</text>
+<text x="1020" y="845" text-anchor="start" font-size="16" fill="#516679" font-weight="700">First 2 days</text>
+<text x="54" y="885" text-anchor="start" font-size="20" fill="#112e42" font-weight="700">2026</text>
+<rect x="204" y="869" width="284" height="15" rx="4" fill="#edf2f6"/>
+<rect x="204" y="869" width="91.28571428571429" height="15" rx="4" fill="#00745f"/>
+<text x="508" y="885" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€18,000</text>
+<text x="660" y="885" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">2</text>
+<text x="840" y="885" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€9,000</text>
+<text x="1020" y="885" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€18,000</text>
+<text x="54" y="928" text-anchor="start" font-size="20" fill="#112e42" font-weight="700">2025</text>
+<rect x="204" y="912" width="284" height="15" rx="4" fill="#edf2f6"/>
+<rect x="204" y="912" width="284.0" height="15" rx="4" fill="#6283ae"/>
+<text x="508" y="928" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€56,000</text>
+<text x="660" y="928" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">7</text>
+<text x="840" y="928" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€8,000</text>
+<text x="1020" y="928" text-anchor="start" font-size="19" fill="#112e42" font-weight="700">€15,000</text>
+<text x="54" y="976" text-anchor="start" font-size="17" fill="#00745f" font-weight="700">First 2 days    /    €18,000 vs €15,000 last year (+20.0%). Check weekday mix and availability before judging demand.</text>
+<rect x="32" y="1021" width="1136" height="175" rx="12" fill="#ffffff"/>
+<text x="54" y="1061" text-anchor="start" font-size="18" fill="#00745f" font-weight="700">Yesterday · Boots</text>
+<text x="284" y="1061" text-anchor="start" font-size="18" fill="#112e42" font-weight="400">€18,000 vs €12,000 last year. Seven-day daily average €13,714 vs €11,429.</text>
+<text x="54" y="1111" text-anchor="start" font-size="18" fill="#00745f" font-weight="700">Product type</text>
+<text x="284" y="1111" text-anchor="start" font-size="18" fill="#112e42" font-weight="400">Football boots   €+16,000 YoY    /    Sprint Pro   €+16,000.</text>
+<text x="54" y="1161" text-anchor="start" font-size="18" fill="#00745f" font-weight="700">Product group</text>
+<text x="284" y="1161" text-anchor="start" font-size="18" fill="#112e42" font-weight="400">Teamwear    €-8,000 YoY    /    Largest contributor · Club Jacket.</text>
+<text x="32" y="1235" text-anchor="start" font-size="17" fill="#516679" font-weight="400">¹ Net profit here means net margin less advertising cost. Rate movements use percentage points (pp).</text>
+</svg>
